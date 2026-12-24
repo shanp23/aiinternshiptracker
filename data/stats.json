@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T07:18:33Z",
-  "duration_seconds": 581.0,
+  "generated_at": "2026-12-24T15:32:57Z",
+  "duration_seconds": 178.9,
   "companies_total": 5472,
   "companies_by_source": {
     "greenhouse": 1276,
@@ -15,19 +15,17 @@
     "amazon": 1,
     "breezy": 23
   },
-  "quarantined": 1111,
-  "fetched_ok": 3502,
-  "fetch_errors": 859,
+  "quarantined": 1782,
+  "fetched_ok": 3474,
+  "fetch_errors": 216,
   "errors_by_source": {
-    "greenhouse": 29,
-    "workday": 701,
-    "lever": 12,
-    "ashby": 17,
-    "workable": 98,
-    "oracle": 1,
-    "recruitee": 1
+    "workday": 199,
+    "lever": 1,
+    "greenhouse": 8,
+    "workable": 7,
+    "oracle": 1
   },
-  "fetch_success_rate": 0.803,
+  "fetch_success_rate": 0.941,
   "roles_matched": 0,
   "roles_by_source": {},
   "roles_by_cycle": {},
